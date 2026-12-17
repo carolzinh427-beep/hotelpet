@@ -465,6 +465,32 @@ a {
   transform: scale(0.98);
 }
 
+/* Divisor Orgânico Ondulado apenas entre Hero e Serviços (sem parte reta) */
+.hero-organic-divider {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  padding: 12px 0 8px;
+  background-color: var(--bg-cream);
+}
+
+.hero-organic-svg {
+  display: block;
+  width: 106%;
+  height: 54px;
+  margin-left: -3%;
+  animation: organicWaveFloat 6.5s ease-in-out infinite alternate;
+}
+
+@keyframes organicWaveFloat {
+  0% {
+    transform: translateX(-1.5%);
+  }
+  100% {
+    transform: translateX(1.5%);
+  }
+}
+
 /* Divisores Animados de Patinhas Sólidas de um canto ao outro (Sem linha reta) */
 .paw-divider {
   width: 100%;
@@ -1398,6 +1424,10 @@ a {
     padding: 13px 22px;
   }
 
+  .hero-organic-svg {
+    height: 76px;
+  }
+
   .paw-divider {
     padding: 34px 24px;
   }
@@ -1533,7 +1563,8 @@ a {
 
   .paw-step,
   .form-paw,
-  .star-icon {
+  .star-icon,
+  .hero-organic-svg {
     animation: none;
   }
 
