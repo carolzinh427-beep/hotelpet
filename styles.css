@@ -276,19 +276,19 @@ a {
   outline: none;
 }
 
-/* Hero Section Melhorado (Fundo creme preservado + detalhes em preto sólido) */
+/* Hero Section */
 .hero {
   background-color: var(--bg-cream);
-  padding: 104px 0 44px;
+  padding: 104px 0 18px;
 }
 
 .hero-top-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 12px;
-  margin-bottom: 26px;
+  margin-bottom: 22px;
 }
 
 .hero-location-pill {
@@ -309,34 +309,6 @@ a {
   width: 17px;
   height: 17px;
   color: var(--accent-terracotta);
-}
-
-.btn-rules-trigger {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 9px 18px;
-  border-radius: var(--radius-pill);
-  border: 1.5px solid var(--ink-black);
-  background-color: var(--bg-white);
-  color: var(--ink-black);
-  font-weight: 800;
-  font-size: 0.9rem;
-  cursor: pointer;
-  transition: background-color 0.2s ease, color 0.2s ease, transform 0.18s ease;
-}
-
-.btn-rules-trigger:hover,
-.btn-rules-trigger:focus-visible {
-  background-color: var(--ink-black);
-  color: var(--bg-white);
-  outline: none;
-}
-
-.btn-rules-trigger:active {
-  transform: scale(0.98);
 }
 
 .hero-grid {
@@ -501,107 +473,118 @@ a {
   color: var(--bg-cream);
 }
 
-/* Divisores Animados Sólidos */
-.wave-divider {
-  width: 100%;
-  overflow: hidden;
-  line-height: 0;
-  background-color: var(--bg-cream);
+/* Barra de Regras abaixo do Hero */
+.rules-bar {
+  display: flex;
+  justify-content: center;
+  margin-top: 34px;
 }
 
-.wave-svg {
-  display: block;
-  width: 112%;
-  height: 44px;
-  margin-left: -6%;
-  animation: waveSway 7s ease-in-out infinite alternate;
+.btn-rules-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 24px;
+  border-radius: var(--radius-pill);
+  border: 2px solid var(--ink-black);
+  background-color: var(--bg-white);
+  color: var(--ink-black);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.96rem;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 var(--ink-black);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.18s ease;
 }
 
-@keyframes waveSway {
-  0% {
-    transform: translateX(-2.5%);
-  }
-  100% {
-    transform: translateX(2.5%);
-  }
+.btn-rules-trigger:hover,
+.btn-rules-trigger:focus-visible {
+  background-color: var(--ink-black);
+  color: var(--bg-white);
+  outline: none;
 }
 
+.btn-rules-trigger:active {
+  transform: scale(0.98);
+}
+
+/* Divisores Animados de Patinhas Sólidas (Sem nenhuma linha reta) */
 .paw-divider {
   width: 100%;
-  padding: 20px 0;
+  padding: 26px 0;
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: var(--bg-cream);
 }
 
-.paw-divider-cream {
-  background-color: var(--bg-cream);
+.paw-divider-footer {
+  padding: 22px 0 18px;
 }
 
 .paw-track {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
   color: var(--ink-black);
 }
 
 .paw-step {
   width: 24px;
   height: 24px;
-  opacity: 0.25;
+  opacity: 0.22;
   animation: pawWalk 3s ease-in-out infinite;
 }
 
 .paw-step-1 {
-  transform: rotate(-12deg) translateY(3px);
+  transform: rotate(-14deg) translateY(4px);
   animation-delay: 0s;
 }
 
 .paw-step-2 {
-  transform: rotate(12deg) translateY(-3px);
+  transform: rotate(14deg) translateY(-4px);
   animation-delay: 0.45s;
 }
 
 .paw-step-3 {
-  transform: rotate(-10deg) translateY(3px);
+  transform: rotate(-12deg) translateY(4px);
   animation-delay: 0.9s;
 }
 
 .paw-step-4 {
-  transform: rotate(10deg) translateY(-3px);
+  transform: rotate(12deg) translateY(-4px);
   animation-delay: 1.35s;
 }
 
 .paw-step-5 {
-  transform: rotate(-12deg) translateY(3px);
+  transform: rotate(-14deg) translateY(4px);
   animation-delay: 1.8s;
 }
 
 @keyframes pawWalk {
   0%, 100% {
-    opacity: 0.2;
+    opacity: 0.18;
   }
   45% {
-    opacity: 0.88;
+    opacity: 0.9;
   }
 }
 
-/* Seções */
+/* Seções contínuas no fundo creme (sem divisões em linha reta) */
 .section {
-  padding: 52px 0;
-}
-
-.section-white {
-  background-color: var(--bg-white);
-}
-
-.section-cream {
+  padding: 24px 0;
   background-color: var(--bg-cream);
+}
+
+.section-compact {
+  padding: 10px 0;
 }
 
 .section-header {
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: 28px;
 }
 
 .section-tag {
@@ -611,15 +594,11 @@ a {
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--ink-black);
-  background-color: var(--bg-cream-soft);
+  background-color: var(--bg-white);
+  border: 1.5px solid var(--border-warm);
   padding: 5px 14px;
   border-radius: var(--radius-pill);
   margin-bottom: 10px;
-}
-
-.section-cream .section-tag {
-  background-color: var(--bg-white);
-  border: 1px solid var(--border-warm);
 }
 
 .section-title {
@@ -639,7 +618,7 @@ a {
 }
 
 .service-card {
-  background-color: var(--bg-cream);
+  background-color: var(--bg-white);
   border: 2px solid var(--ink-black);
   border-radius: var(--radius-md);
   padding: 26px 22px;
@@ -763,6 +742,7 @@ a {
   overflow: hidden;
   border-radius: var(--radius-md);
   border: 2px solid var(--ink-black);
+  background-color: var(--bg-white);
 }
 
 .gallery-track {
@@ -817,7 +797,7 @@ a {
 }
 
 .product-card {
-  background-color: var(--bg-cream);
+  background-color: var(--bg-white);
   border: 2px solid var(--ink-black);
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -830,7 +810,6 @@ a {
   aspect-ratio: 4 / 3;
   background-color: var(--bg-cream);
   overflow: hidden;
-  border-bottom: 1.5px solid var(--border-warm);
 }
 
 .product-media img {
@@ -863,6 +842,50 @@ a {
   margin-bottom: 8px;
 }
 
+/* Mini Seção de Instagram e TikTok */
+.social-strip {
+  background-color: var(--bg-white);
+  border: 2px solid var(--ink-black);
+  border-radius: var(--radius-md);
+  padding: 22px 20px;
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  box-shadow: 6px 6px 0 var(--ink-black);
+}
+
+.social-strip-title {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--ink-black);
+  margin-bottom: 4px;
+}
+
+.social-strip-sub {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-brown-soft);
+}
+
+.social-strip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.social-strip-actions .btn {
+  min-width: 150px;
+  flex: 1;
+  max-width: 210px;
+}
+
 /* Formulário de Reserva */
 .booking-form {
   background-color: var(--bg-white);
@@ -871,7 +894,7 @@ a {
   padding: 24px 20px;
   box-shadow: 8px 8px 0 var(--ink-black);
   max-width: 760px;
-  margin: 0 auto 28px;
+  margin: 0 auto;
 }
 
 .form-grid {
@@ -931,14 +954,21 @@ a {
   margin-bottom: 10px;
 }
 
-/* Localização */
-.location-box {
+/* Localização Integrada */
+.location-card {
   background-color: var(--bg-white);
   border: 2px solid var(--ink-black);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   padding: 22px 20px;
   max-width: 760px;
   margin: 0 auto;
+  box-shadow: 8px 8px 0 var(--ink-black);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.location-header {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -948,7 +978,7 @@ a {
 
 .location-title {
   font-family: var(--font-display);
-  font-size: 1.22rem;
+  font-size: 1.5rem;
   font-weight: 700;
   color: var(--ink-black);
 }
@@ -959,14 +989,32 @@ a {
   font-weight: 600;
 }
 
-/* Rodapé Pequeno e Enxuto em preto sólido com logo sem fundo */
+.map-embed-wrap {
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid var(--ink-black);
+  background-color: var(--bg-cream-soft);
+}
+
+.map-embed {
+  display: block;
+  width: 100%;
+  height: 280px;
+  border: 0;
+}
+
+/* Rodapé Pequeno e Enxuto (arredondado sem linha reta cortando a página) */
+.site-footer-wrap {
+  padding: 0 0 88px;
+  background-color: var(--bg-cream);
+}
+
 .site-footer {
   background-color: var(--ink-black);
   color: var(--bg-cream);
-  padding: 26px 0;
-}
-
-.footer-inner {
+  border-radius: var(--radius-lg);
+  padding: 24px 22px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1051,6 +1099,47 @@ a {
 .social-btn-wa:focus-visible {
   background-color: var(--accent-sage-hover);
   border-color: var(--accent-sage-hover);
+}
+
+/* Botão Flutuante de WhatsApp embaixo */
+.floating-wa-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 1100;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 54px;
+  padding: 12px 18px;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-sage);
+  color: var(--bg-white);
+  border: 2px solid var(--ink-black);
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 600;
+  box-shadow: 4px 4px 0 var(--ink-black);
+  transition: background-color 0.2s ease, transform 0.18s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.floating-wa-btn svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.floating-wa-btn:hover,
+.floating-wa-btn:focus-visible {
+  background-color: var(--ink-black);
+  color: var(--bg-white);
+  outline: none;
+}
+
+.floating-wa-btn:active {
+  transform: scale(0.96);
 }
 
 /* Modal de Regras */
@@ -1247,7 +1336,7 @@ a {
   }
 
   .hero {
-    padding: 126px 0 64px;
+    padding: 126px 0 24px;
   }
 
   .hero-grid {
@@ -1256,7 +1345,7 @@ a {
   }
 
   .hero-title {
-    font-size: 3.5rem;
+    font-size: 3.4rem;
   }
 
   .hero-subtitle {
@@ -1272,12 +1361,12 @@ a {
     width: auto;
   }
 
-  .wave-svg {
-    height: 62px;
+  .paw-divider {
+    padding: 36px 0;
   }
 
   .section {
-    padding: 72px 0;
+    padding: 28px 0;
   }
 
   .section-title {
@@ -1306,6 +1395,7 @@ a {
   .gallery-viewport {
     overflow: visible;
     border: none;
+    background-color: transparent;
   }
 
   .gallery-track {
@@ -1336,6 +1426,18 @@ a {
     gap: 22px;
   }
 
+  .social-strip {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    padding: 24px 30px;
+  }
+
+  .social-strip-actions {
+    width: auto;
+    flex-wrap: nowrap;
+  }
+
   .booking-form {
     padding: 34px 32px;
   }
@@ -1345,23 +1447,40 @@ a {
     gap: 18px;
   }
 
-  .location-box {
-    flex-direction: row;
-    justify-content: space-between;
-    text-align: left;
-    padding: 24px 30px;
+  .location-card {
+    padding: 28px 30px;
   }
 
-  .footer-inner {
+  .location-header {
     flex-direction: row;
     justify-content: space-between;
     text-align: left;
+  }
+
+  .map-embed {
+    height: 320px;
+  }
+
+  .site-footer-wrap {
+    padding: 0 0 36px;
+  }
+
+  .site-footer {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    padding: 26px 30px;
   }
 
   .footer-brand-group {
     flex-direction: row;
     align-items: center;
     gap: 16px;
+  }
+
+  .floating-wa-btn {
+    right: 24px;
+    bottom: 24px;
   }
 }
 
@@ -1370,7 +1489,6 @@ a {
     scroll-behavior: auto;
   }
 
-  .wave-svg,
   .paw-step {
     animation: none;
   }
