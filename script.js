@@ -180,11 +180,50 @@
 
   handleViewportChange();
 
-  /* 4. Mini Questionário de Reserva para WhatsApp */
+  /* 4. Mini Questionário de Reserva para WhatsApp (Day care usa Horário, Hotelaria usa Data de saída) */
   var bookingForm = document.getElementById("bookingForm");
   var formFeedback = document.getElementById("formFeedback");
+  var serviceSelect = document.getElementById("serviceType");
+  var checkInLabel = document.getElementById("checkInLabel");
   var checkInInput = document.getElementById("checkInDate");
+  var daycareTimeField = document.getElementById("daycareTimeField");
+  var daycareTimeInput = document.getElementById("daycareTime");
+  var checkOutField = document.getElementById("checkOutField");
   var checkOutInput = document.getElementById("checkOutDate");
+
+  function syncServiceFields() {
+    if (!serviceSelect) return;
+    var isDayCare = serviceSelect.value === "Day care";
+
+    if (checkInLabel) {
+      checkInLabel.textContent = isDayCare ? "Data" : "Data de entrada";
+    }
+
+    if (daycareTimeField && daycareTimeInput) {
+      daycareTimeField.hidden = !isDayCare;
+      daycareTimeInput.required = isDayCare;
+      if (!isDayCare) {
+        daycareTimeInput.value = "";
+      }
+    }
+
+    if (checkOutField && checkOutInput) {
+      checkOutField.hidden = isDayCare;
+      checkOutInput.required = !isDayCare;
+      if (isDayCare) {
+        checkOutInput.value = "";
+      }
+    }
+
+    if (formFeedback) {
+      formFeedback.textContent = "";
+    }
+  }
+
+  if (serviceSelect) {
+    serviceSelect.addEventListener("change", syncServiceFields);
+    syncServiceFields();
+  }
 
   if (checkInInput && checkOutInput) {
     var today = new Date();
@@ -219,22 +258,33 @@
       var tutorName = document.getElementById("tutorName").value.trim();
       var petName = document.getElementById("petName").value.trim();
       var petBreed = document.getElementById("petBreed").value.trim();
-      var serviceType = document.getElementById("serviceType").value;
+      var serviceType = serviceSelect ? serviceSelect.value : "Day care";
+      var isDayCare = serviceType === "Day care";
       var checkInDate = checkInInput ? checkInInput.value : "";
+      var daycareTime = daycareTimeInput ? daycareTimeInput.value : "";
       var checkOutDate = checkOutInput ? checkOutInput.value : "";
 
-      if (!tutorName || !petName || !petBreed || !checkInDate || !checkOutDate) {
-        if (formFeedback) {
-          formFeedback.textContent = "Preencha todos os campos para enviar sua reserva";
+      if (isDayCare) {
+        if (!tutorName || !petName || !petBreed || !checkInDate || !daycareTime) {
+          if (formFeedback) {
+            formFeedback.textContent = "Preencha todos os campos para enviar sua reserva";
+          }
+          return;
         }
-        return;
-      }
+      } else {
+        if (!tutorName || !petName || !petBreed || !checkInDate || !checkOutDate) {
+          if (formFeedback) {
+            formFeedback.textContent = "Preencha todos os campos para enviar sua reserva";
+          }
+          return;
+        }
 
-      if (checkOutDate < checkInDate) {
-        if (formFeedback) {
-          formFeedback.textContent = "A data de saída deve ser igual ou posterior à data de entrada";
+        if (checkOutDate < checkInDate) {
+          if (formFeedback) {
+            formFeedback.textContent = "A data de saída deve ser igual ou posterior à data de entrada";
+          }
+          return;
         }
-        return;
       }
 
       if (formFeedback) {
@@ -246,10 +296,16 @@
         "Nome do tutor: " + tutorName,
         "Nome do pet: " + petName,
         "Raça ou porte: " + petBreed,
-        "Serviço desejado: " + serviceType,
-        "Data de entrada: " + formatDateBR(checkInDate),
-        "Data de saída: " + formatDateBR(checkOutDate)
+        "Serviço desejado: " + serviceType
       ];
+
+      if (isDayCare) {
+        lines.push("Data: " + formatDateBR(checkInDate));
+        lines.push("Horário: " + daycareTime);
+      } else {
+        lines.push("Data de entrada: " + formatDateBR(checkInDate));
+        lines.push("Data de saída: " + formatDateBR(checkOutDate));
+      }
 
       var message = encodeURIComponent(lines.join("\n"));
       var url = WHATSAPP_BASE + "?text=" + message;
