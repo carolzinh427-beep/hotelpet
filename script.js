@@ -3,21 +3,32 @@
 
   var WHATSAPP_BASE = "https://wa.me/5511913971117";
 
-  /* 1. Navbar mobile toggle */
+  /* 1. Navbar mobile full-screen glass toggle */
   var navToggle = document.getElementById("navToggle");
   var navLinks = document.getElementById("navLinks");
+
+  function closeMobileNav() {
+    if (!navLinks || !navToggle) return;
+    navLinks.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+    document.body.style.overflow = "";
+  }
 
   if (navToggle && navLinks) {
     navToggle.addEventListener("click", function () {
       var isOpen = navLinks.classList.toggle("is-open");
       navToggle.setAttribute("aria-expanded", String(isOpen));
+      document.body.style.overflow = isOpen ? "hidden" : "";
     });
 
     navLinks.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        navLinks.classList.remove("is-open");
-        navToggle.setAttribute("aria-expanded", "false");
-      });
+      link.addEventListener("click", closeMobileNav);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && navLinks.classList.contains("is-open")) {
+        closeMobileNav();
+      }
     });
   }
 
@@ -391,6 +402,47 @@
         "</svg>";
     });
     formPawsLayer.innerHTML = pawsHtml;
+  }
+
+  var navPawsLayer = document.getElementById("navPawsLayer");
+  if (navPawsLayer) {
+    var navPawsConfig = [
+      { top: 14, left: 10, size: 28, rot: -18, dur: 4.2, delay: 0, max: 0.22 },
+      { top: 20, left: 78, size: 36, rot: 22, dur: 5.0, delay: -1.4, max: 0.18 },
+      { top: 32, left: 18, size: 20, rot: 14, dur: 3.8, delay: -2.2, max: 0.24 },
+      { top: 40, left: 82, size: 26, rot: -24, dur: 4.6, delay: -0.8, max: 0.2 },
+      { top: 54, left: 8, size: 34, rot: 16, dur: 5.2, delay: -3.1, max: 0.18 },
+      { top: 62, left: 76, size: 22, rot: -14, dur: 4.0, delay: -1.9, max: 0.24 },
+      { top: 74, left: 16, size: 30, rot: -20, dur: 4.8, delay: -2.7, max: 0.2 },
+      { top: 82, left: 80, size: 38, rot: 18, dur: 5.4, delay: -0.5, max: 0.16 },
+      { top: 88, left: 44, size: 24, rot: 10, dur: 4.4, delay: -3.4, max: 0.2 },
+      { top: 26, left: 50, size: 18, rot: -12, dur: 3.9, delay: -1.1, max: 0.18 }
+    ];
+
+    var navPawsHtml = "";
+    navPawsConfig.forEach(function (item) {
+      navPawsHtml +=
+        '<svg class="nav-paw" style="top:' +
+        item.top +
+        "%;left:" +
+        item.left +
+        "%;width:" +
+        item.size +
+        "px;height:" +
+        item.size +
+        "px;--paw-rot:" +
+        item.rot +
+        "deg;--paw-max:" +
+        item.max +
+        ";animation-duration:" +
+        item.dur +
+        "s;animation-delay:" +
+        item.delay +
+        's" viewBox="0 0 32 32" fill="currentColor">' +
+        PAW_SVG +
+        "</svg>";
+    });
+    navPawsLayer.innerHTML = navPawsHtml;
   }
 
   /* 6. Transições suaves ao rolar entre sessões */
