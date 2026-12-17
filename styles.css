@@ -355,6 +355,20 @@ a {
   padding: 76px 8px 18px;
 }
 
+.hero-cat-bg {
+  position: absolute;
+  top: 56%;
+  left: -36px;
+  transform: translateY(-48%);
+  width: 220px;
+  max-width: none;
+  height: auto;
+  opacity: 0.28;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
 .hero-dog-bg {
   position: absolute;
   top: 50%;
@@ -1468,6 +1482,14 @@ a {
     min-height: 450px;
     padding: 90px 0 22px;
     justify-content: flex-end;
+  }
+
+  .hero-cat-bg {
+    left: -18px;
+    top: 56%;
+    width: 270px;
+    opacity: 0.32;
+    transform: translateY(-46%);
   }
 
   .hero-dog-bg {
