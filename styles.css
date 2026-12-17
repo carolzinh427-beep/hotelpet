@@ -426,65 +426,55 @@ a {
   transform: scale(0.98);
 }
 
-/* Divisores Animados de Patinhas Sólidas (Sem nenhuma linha reta) */
+/* Divisores Animados de Patinhas Sólidas de um canto ao outro (Sem linha reta) */
 .paw-divider {
   width: 100%;
-  padding: 26px 0;
+  padding: 26px 14px;
   display: flex;
   justify-content: center;
   align-items: center;
   background-color: var(--bg-cream);
+  overflow: hidden;
 }
 
 .paw-divider-footer {
-  padding: 22px 0 18px;
+  padding: 22px 14px 18px;
 }
 
 .paw-track {
+  width: 100%;
   display: flex;
   align-items: center;
-  gap: 22px;
+  justify-content: space-between;
+  gap: 8px;
   color: var(--ink-black);
 }
 
 .paw-step {
-  width: 24px;
-  height: 24px;
-  opacity: 0.22;
-  animation: pawWalk 3s ease-in-out infinite;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  opacity: 0.16;
+  animation: pawWalk 3.4s ease-in-out infinite;
 }
 
-.paw-step-1 {
-  transform: rotate(-14deg) translateY(4px);
-  animation-delay: 0s;
+.paw-step-odd {
+  transform: rotate(74deg) translateY(5px);
 }
 
-.paw-step-2 {
-  transform: rotate(14deg) translateY(-4px);
-  animation-delay: 0.45s;
-}
-
-.paw-step-3 {
-  transform: rotate(-12deg) translateY(4px);
-  animation-delay: 0.9s;
-}
-
-.paw-step-4 {
-  transform: rotate(12deg) translateY(-4px);
-  animation-delay: 1.35s;
-}
-
-.paw-step-5 {
-  transform: rotate(-14deg) translateY(4px);
-  animation-delay: 1.8s;
+.paw-step-even {
+  transform: rotate(102deg) translateY(-5px);
 }
 
 @keyframes pawWalk {
   0%, 100% {
-    opacity: 0.18;
+    opacity: 0.14;
   }
-  45% {
-    opacity: 0.9;
+  38% {
+    opacity: 0.88;
+  }
+  65% {
+    opacity: 0.24;
   }
 }
 
@@ -804,6 +794,8 @@ a {
 
 /* Formulário de Reserva */
 .booking-form {
+  position: relative;
+  overflow: hidden;
   background-color: var(--bg-white);
   border: 2px solid var(--ink-black);
   border-radius: var(--radius-lg);
@@ -811,6 +803,70 @@ a {
   box-shadow: 8px 8px 0 var(--ink-black);
   max-width: 760px;
   margin: 0 auto;
+}
+
+.booking-form > *:not(.form-paws-layer) {
+  position: relative;
+  z-index: 1;
+}
+
+.form-paws-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.form-paw {
+  position: absolute;
+  left: -48px;
+  color: var(--ink-black);
+  opacity: 0;
+  will-change: transform, opacity;
+  animation-name: formPawAcross;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.form-paw-reverse {
+  left: auto;
+  right: -48px;
+  animation-name: formPawAcrossReverse;
+}
+
+@keyframes formPawAcross {
+  0% {
+    transform: translateX(0) rotate(78deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--paw-alpha, 0.1);
+  }
+  85% {
+    opacity: var(--paw-alpha, 0.1);
+  }
+  100% {
+    transform: translateX(840px) rotate(98deg);
+    opacity: 0;
+  }
+}
+
+@keyframes formPawAcrossReverse {
+  0% {
+    transform: translateX(0) rotate(-78deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--paw-alpha, 0.1);
+  }
+  85% {
+    opacity: var(--paw-alpha, 0.1);
+  }
+  100% {
+    transform: translateX(-840px) rotate(-98deg);
+    opacity: 0;
+  }
 }
 
 .form-grid {
@@ -1299,7 +1355,12 @@ a {
   }
 
   .paw-divider {
-    padding: 36px 0;
+    padding: 34px 24px;
+  }
+
+  .paw-step {
+    width: 25px;
+    height: 25px;
   }
 
   .section {
@@ -1426,7 +1487,8 @@ a {
     scroll-behavior: auto;
   }
 
-  .paw-step {
+  .paw-step,
+  .form-paw {
     animation: none;
   }
 

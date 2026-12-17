@@ -313,7 +313,87 @@
     });
   }
 
-  /* 5. Transições suaves ao rolar entre sessões */
+  /* 5. Patinhas de canto a canto nos divisores e patinhas flutuantes no formulário */
+  var PAW_SVG =
+    '<ellipse cx="16" cy="21" rx="6.5" ry="5.5"/>' +
+    '<circle cx="8" cy="13.5" r="2.8"/>' +
+    '<circle cx="13.2" cy="9.5" r="2.8"/>' +
+    '<circle cx="18.8" cy="9.5" r="2.8"/>' +
+    '<circle cx="24" cy="13.5" r="2.8"/>';
+
+  function buildEdgeToEdgePaws() {
+    var tracks = document.querySelectorAll(".paw-track");
+    var isMobile = window.innerWidth < 768;
+    var count = isMobile ? 9 : 18;
+
+    tracks.forEach(function (track) {
+      var html = "";
+      for (var i = 0; i < count; i++) {
+        var stepClass = i % 2 === 0 ? "paw-step-odd" : "paw-step-even";
+        var delay = (i * (3.4 / count)).toFixed(2);
+        html +=
+          '<svg class="paw-step ' +
+          stepClass +
+          '" style="animation-delay:' +
+          delay +
+          's" viewBox="0 0 32 32" fill="currentColor">' +
+          PAW_SVG +
+          "</svg>";
+      }
+      track.innerHTML = html;
+    });
+  }
+
+  buildEdgeToEdgePaws();
+  var resizePawTimer = null;
+  window.addEventListener("resize", function () {
+    window.clearTimeout(resizePawTimer);
+    resizePawTimer = window.setTimeout(buildEdgeToEdgePaws, 180);
+  });
+
+  var formPawsLayer = document.getElementById("formPawsLayer");
+  if (formPawsLayer) {
+    var formPawsConfig = [
+      { top: 8, size: 18, duration: 11, delay: 0, alpha: 0.08, reverse: false },
+      { top: 18, size: 30, duration: 15, delay: -4, alpha: 0.07, reverse: true },
+      { top: 28, size: 22, duration: 12, delay: -7, alpha: 0.09, reverse: false },
+      { top: 38, size: 34, duration: 16, delay: -2, alpha: 0.06, reverse: true },
+      { top: 48, size: 16, duration: 9.5, delay: -5.5, alpha: 0.1, reverse: false },
+      { top: 58, size: 26, duration: 13.5, delay: -9, alpha: 0.08, reverse: true },
+      { top: 68, size: 20, duration: 11.5, delay: -3, alpha: 0.09, reverse: false },
+      { top: 78, size: 32, duration: 15.5, delay: -11, alpha: 0.07, reverse: true },
+      { top: 86, size: 17, duration: 10, delay: -6.5, alpha: 0.09, reverse: false },
+      { top: 14, size: 24, duration: 14, delay: -10, alpha: 0.07, reverse: false },
+      { top: 52, size: 28, duration: 14.5, delay: -1.5, alpha: 0.07, reverse: true },
+      { top: 73, size: 15, duration: 10.5, delay: -8, alpha: 0.1, reverse: false }
+    ];
+
+    var pawsHtml = "";
+    formPawsConfig.forEach(function (item) {
+      var cls = item.reverse ? "form-paw form-paw-reverse" : "form-paw";
+      pawsHtml +=
+        '<svg class="' +
+        cls +
+        '" style="top:' +
+        item.top +
+        "%;width:" +
+        item.size +
+        "px;height:" +
+        item.size +
+        "px;animation-duration:" +
+        item.duration +
+        "s;animation-delay:" +
+        item.delay +
+        "s;--paw-alpha:" +
+        item.alpha +
+        '" viewBox="0 0 32 32" fill="currentColor">' +
+        PAW_SVG +
+        "</svg>";
+    });
+    formPawsLayer.innerHTML = pawsHtml;
+  }
+
+  /* 6. Transições suaves ao rolar entre sessões */
   var revealElements = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     var observer = new IntersectionObserver(
