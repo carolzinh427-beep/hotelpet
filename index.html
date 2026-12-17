@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Hotelzinho Pet Jardim Pestana Osasco</title>
+  <meta name="description" content="Hotelzinho Pet em Jardim Pestana Osasco Day care e Hotelaria com muito amor e carinho">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar Flutuante -->
+  <header class="floating-nav-wrap" id="topo">
+    <nav class="floating-nav" aria-label="Navegação principal">
+      <a href="#inicio" class="nav-brand" aria-label="Hotelzinho Pet início">
+        <img src="assets/logo-hotelzinho-pet.svg" alt="Hotelzinho Pet" class="nav-logo" width="180" height="42">
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#lojinha" class="nav-link">Lojinha</a>
+        <a href="#reserva" class="nav-link nav-link-cta">Reservar</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section (Sem logo nesta seção) -->
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div class="hero-top-action reveal">
+          <button type="button" class="btn-rules-trigger" id="openRulesBtn" aria-haspopup="dialog" aria-controls="rulesModal">
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M9 5H7C5.89543 5 5 5.89543 5 7V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V7C19 5.89543 18.1046 5 17 5H15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <rect x="9" y="3" width="6" height="4" rx="1.5" stroke="currentColor" stroke-width="2"/>
+              <path d="M9 12H15M9 16H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Regras do Hotel</span>
+          </button>
+        </div>
+
+        <div class="hero-content reveal">
+          <div class="hero-stars" aria-label="Avaliação cinco estrelas">
+            <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z"/></svg>
+            <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L14.9 8.6L22 9.3L16.6 14L18.2 21L12 17.3L5.8 21L7.4 14L2 9.3L9.1 8.6L12 2Z"/></svg>
+          </div>
+
+          <h1 class="hero-title">Hotelzinho Pet</h1>
+
+          <p class="hero-subtitle">
+            Seu Pet é bem vindo em nosso espaço Cuidamos com muito amor e carinho como se fosse da família
+          </p>
+
+          <p class="hero-callout">Trabalhe e viaje tranquilo</p>
+
+          <div class="hero-actions">
+            <a href="#reserva" class="btn btn-primary btn-lg">Reserve agora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisor Animado em Onda Sólida -->
+    <div class="wave-divider wave-to-white" aria-hidden="true">
+      <svg class="wave-svg" viewBox="0 0 1440 76" preserveAspectRatio="none">
+        <path class="wave-path" d="M0,38 C240,76 480,0 720,38 C960,76 1200,0 1440,38 L1440,76 L0,76 Z" fill="#FFFFFF"/>
+      </svg>
+    </div>
+
+    <!-- Serviços e Horários -->
+    <section class="section section-white" id="servicos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nossos cuidados</span>
+          <h2 class="section-title">Serviços e Horários</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon-box service-icon-sage" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 2V4M12 20V22M4.93 4.93L6.34 6.34M17.66 17.66L19.07 19.07M2 12H4M20 12H22M4.93 19.07L6.34 17.66M17.66 6.34L19.07 4.93" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Day care</h3>
+            <p class="service-badge">Dias úteis</p>
+            <p class="service-desc">Rotina divertida segura e cheia de carinho durante o seu dia</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon-box service-icon-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 10.5L12 3L21 10.5V20C21 20.5523 20.5523 21 20 21H4C3.44772 21 3 20.5523 3 20V10.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M9 21V14H15V21" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-title">Hotelaria</h3>
+            <p class="service-badge">7 dias na semana</p>
+            <p class="service-desc">Hospedagem acolhedora para você viajar com total tranquilidade</p>
+          </article>
+        </div>
+
+        <div class="hours-card reveal">
+          <div class="hours-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 7V12L15.5 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="hours-content">
+            <h3 class="hours-title">Horário de funcionamento</h3>
+            <div class="hours-list">
+              <p class="hours-item hours-open">Segunda a sexta de 7 as 19h</p>
+              <p class="hours-item hours-closed">Sábado e domingo fechado</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisor Animado de Patinhas Sólidas -->
+    <div class="paw-divider paw-divider-cream" aria-hidden="true">
+      <div class="paw-track">
+        <svg class="paw-step paw-step-1" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-2" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-3" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-4" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-5" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+      </div>
+    </div>
+
+    <!-- Galeria de 6 Imagens -->
+    <section class="section section-cream" id="galeria">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nosso espaço</span>
+          <h2 class="section-title">Momentos felizes por aqui</h2>
+        </div>
+
+        <div class="gallery-wrapper reveal" id="galleryCarousel" aria-roledescription="carrossel" aria-label="Galeria de fotos do Hotelzinho Pet">
+          <div class="gallery-viewport">
+            <div class="gallery-track" id="galleryTrack">
+              <figure class="gallery-item">
+                <img src="assets/images/galeria-1.png" alt="Hóspede feliz usando bandana do Hotelzinho Pet" loading="lazy">
+              </figure>
+              <figure class="gallery-item">
+                <img src="assets/images/galeria-2.png" alt="Cães descansando tranquilos no sofá" loading="lazy">
+              </figure>
+              <figure class="gallery-item">
+                <img src="assets/images/galeria-3.jpg" alt="Cachorros brincando juntos com brinquedos" loading="lazy">
+              </figure>
+              <figure class="gallery-item">
+                <img src="assets/images/galeria-4.jpg" alt="Cachorros se alimentando em tigelas limpas" loading="lazy">
+              </figure>
+              <figure class="gallery-item">
+                <img src="assets/images/galeria-5.jpg" alt="Cachorro recebendo carinho e atenção" loading="lazy">
+              </figure>
+              <figure class="gallery-item">
+                <img src="assets/images/galeria-6.jpg" alt="Cachorro aproveitando banho relaxante" loading="lazy">
+              </figure>
+            </div>
+          </div>
+
+          <div class="gallery-dots" id="galleryDots" aria-label="Selecionar foto">
+            <button type="button" class="gallery-dot is-active" data-index="0" aria-label="Foto 1"></button>
+            <button type="button" class="gallery-dot" data-index="1" aria-label="Foto 2"></button>
+            <button type="button" class="gallery-dot" data-index="2" aria-label="Foto 3"></button>
+            <button type="button" class="gallery-dot" data-index="3" aria-label="Foto 4"></button>
+            <button type="button" class="gallery-dot" data-index="4" aria-label="Foto 5"></button>
+            <button type="button" class="gallery-dot" data-index="5" aria-label="Foto 6"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisor Animado em Onda Sólida -->
+    <div class="wave-divider wave-to-white" aria-hidden="true">
+      <svg class="wave-svg" viewBox="0 0 1440 76" preserveAspectRatio="none">
+        <path class="wave-path wave-path-reverse" d="M0,38 C240,0 480,76 720,38 C960,0 1200,76 1440,38 L1440,76 L0,76 Z" fill="#FFFFFF"/>
+      </svg>
+    </div>
+
+    <!-- Lojinha Pet Sem Preços -->
+    <section class="section section-white" id="lojinha">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Lojinha Pet</span>
+          <h2 class="section-title">Cuidado e conforto para levar</h2>
+        </div>
+
+        <div class="shop-grid">
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/produto-cinto.jpg" alt="Cinto para transporte Pet" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Cinto para transporte Pet</h3>
+              <p class="product-desc">Item obrigatório por lei no Brasil para garantir que seu animal viaje protegido contra freadas bruscas e para evitar multas</p>
+              <a
+                href="https://wa.me/5511913971117?text=Ol%C3%A1%20gostaria%20de%20conferir%20a%20disponibilidade%20do%20Cinto%20para%20transporte%20Pet"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.85 16.05C17.6 16.75 16.41 17.38 15.83 17.46C15.29 17.54 14.62 17.57 13.88 17.33C13.43 17.19 12.85 17 12.11 16.68C9 15.34 6.97 12.19 6.81 11.98C6.66 11.77 5.55 10.31 5.55 8.79C5.55 7.27 6.34 6.53 6.62 6.22C6.9 5.91 7.23 5.83 7.44 5.83C7.65 5.83 7.86 5.83 8.04 5.84C8.23 5.85 8.49 5.77 8.74 6.38C9 7 9.62 8.52 9.7 8.68C9.78 8.84 9.83 9.02 9.73 9.23C9.63 9.44 9.57 9.57 9.41 9.75C9.26 9.93 9.09 10.16 8.95 10.3C8.8 10.45 8.64 10.61 8.82 10.92C9 11.23 9.62 12.24 10.54 13.06C11.72 14.11 12.71 14.44 13.02 14.59C13.33 14.74 13.51 14.72 13.69 14.51C13.87 14.3 14.47 13.6 14.68 13.29C14.89 12.98 15.1 13.03 15.38 13.14C15.67 13.24 17.19 13.99 17.5 14.15C17.81 14.3 18.02 14.38 18.09 14.51C18.17 14.64 18.17 15.35 17.85 16.05Z"/></svg>
+                <span>Confira disponibilidade no WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/produto-cama.jpg" alt="Cama Pet" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Cama Pet</h3>
+              <p class="product-desc">Disponível em todos os tamanhos para o conforto do seu amigo</p>
+              <a
+                href="https://wa.me/5511913971117?text=Ol%C3%A1%20gostaria%20de%20conferir%20a%20disponibilidade%20da%20Cama%20Pet"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.85 16.05C17.6 16.75 16.41 17.38 15.83 17.46C15.29 17.54 14.62 17.57 13.88 17.33C13.43 17.19 12.85 17 12.11 16.68C9 15.34 6.97 12.19 6.81 11.98C6.66 11.77 5.55 10.31 5.55 8.79C5.55 7.27 6.34 6.53 6.62 6.22C6.9 5.91 7.23 5.83 7.44 5.83C7.65 5.83 7.86 5.83 8.04 5.84C8.23 5.85 8.49 5.77 8.74 6.38C9 7 9.62 8.52 9.7 8.68C9.78 8.84 9.83 9.02 9.73 9.23C9.63 9.44 9.57 9.57 9.41 9.75C9.26 9.93 9.09 10.16 8.95 10.3C8.8 10.45 8.64 10.61 8.82 10.92C9 11.23 9.62 12.24 10.54 13.06C11.72 14.11 12.71 14.44 13.02 14.59C13.33 14.74 13.51 14.72 13.69 14.51C13.87 14.3 14.47 13.6 14.68 13.29C14.89 12.98 15.1 13.03 15.38 13.14C15.67 13.24 17.19 13.99 17.5 14.15C17.81 14.3 18.02 14.38 18.09 14.51C18.17 14.64 18.17 15.35 17.85 16.05Z"/></svg>
+                <span>Confira disponibilidade no WhatsApp</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img src="assets/images/produto-coleira.jpg" alt="Coleira antipulgas e carrapatos para cães" loading="lazy">
+            </div>
+            <div class="product-body">
+              <h3 class="product-title">Coleira antipulgas e carrapatos para cães</h3>
+              <p class="product-desc">Proteção prática e contínua contra parasitas por vários meses</p>
+              <a
+                href="https://wa.me/5511913971117?text=Ol%C3%A1%20gostaria%20de%20conferir%20a%20disponibilidade%20da%20Coleira%20antipulgas%20e%20carrapatos%20para%20c%C3%A3es"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                <svg class="icon-inline" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.85 16.05C17.6 16.75 16.41 17.38 15.83 17.46C15.29 17.54 14.62 17.57 13.88 17.33C13.43 17.19 12.85 17 12.11 16.68C9 15.34 6.97 12.19 6.81 11.98C6.66 11.77 5.55 10.31 5.55 8.79C5.55 7.27 6.34 6.53 6.62 6.22C6.9 5.91 7.23 5.83 7.44 5.83C7.65 5.83 7.86 5.83 8.04 5.84C8.23 5.85 8.49 5.77 8.74 6.38C9 7 9.62 8.52 9.7 8.68C9.78 8.84 9.83 9.02 9.73 9.23C9.63 9.44 9.57 9.57 9.41 9.75C9.26 9.93 9.09 10.16 8.95 10.3C8.8 10.45 8.64 10.61 8.82 10.92C9 11.23 9.62 12.24 10.54 13.06C11.72 14.11 12.71 14.44 13.02 14.59C13.33 14.74 13.51 14.72 13.69 14.51C13.87 14.3 14.47 13.6 14.68 13.29C14.89 12.98 15.1 13.03 15.38 13.14C15.67 13.24 17.19 13.99 17.5 14.15C17.81 14.3 18.02 14.38 18.09 14.51C18.17 14.64 18.17 15.35 17.85 16.05Z"/></svg>
+                <span>Confira disponibilidade no WhatsApp</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisor Animado de Patinhas Sólidas -->
+    <div class="paw-divider paw-divider-cream" aria-hidden="true">
+      <div class="paw-track">
+        <svg class="paw-step paw-step-1" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-2" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-3" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-4" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+        <svg class="paw-step paw-step-5" viewBox="0 0 32 32" fill="currentColor"><ellipse cx="16" cy="21" rx="6.5" ry="5.5"/><circle cx="8" cy="13.5" r="2.8"/><circle cx="13.2" cy="9.5" r="2.8"/><circle cx="18.8" cy="9.5" r="2.8"/><circle cx="24" cy="13.5" r="2.8"/></svg>
+      </div>
+    </div>
+
+    <!-- Mini Questionário de Reserva para WhatsApp -->
+    <section class="section section-cream" id="reserva">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Agendamento rápido</span>
+          <h2 class="section-title">Reserve a vaga do seu pet</h2>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="tutorName">Nome do tutor</label>
+              <input type="text" id="tutorName" name="tutorName" placeholder="Digite seu nome" autocomplete="name" required>
+            </div>
+
+            <div class="form-field">
+              <label for="petName">Nome do pet</label>
+              <input type="text" id="petName" name="petName" placeholder="Digite o nome do pet" required>
+            </div>
+
+            <div class="form-field">
+              <label for="petBreed">Raça ou porte</label>
+              <input type="text" id="petBreed" name="petBreed" placeholder="Ex Shih Tzu porte pequeno" required>
+            </div>
+
+            <div class="form-field">
+              <label for="serviceType">Serviço desejado</label>
+              <select id="serviceType" name="serviceType" required>
+                <option value="Day care">Day care</option>
+                <option value="Hotelaria">Hotelaria</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="checkInDate">Data de entrada</label>
+              <input type="date" id="checkInDate" name="checkInDate" required>
+            </div>
+
+            <div class="form-field">
+              <label for="checkOutDate">Data de saída</label>
+              <input type="date" id="checkOutDate" name="checkOutDate" required>
+            </div>
+          </div>
+
+          <p class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></p>
+
+          <button type="submit" class="btn btn-primary btn-lg btn-block">
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.85 16.05C17.6 16.75 16.41 17.38 15.83 17.46C15.29 17.54 14.62 17.57 13.88 17.33C13.43 17.19 12.85 17 12.11 16.68C9 15.34 6.97 12.19 6.81 11.98C6.66 11.77 5.55 10.31 5.55 8.79C5.55 7.27 6.34 6.53 6.62 6.22C6.9 5.91 7.23 5.83 7.44 5.83C7.65 5.83 7.86 5.83 8.04 5.84C8.23 5.85 8.49 5.77 8.74 6.38C9 7 9.62 8.52 9.7 8.68C9.78 8.84 9.83 9.02 9.73 9.23C9.63 9.44 9.57 9.57 9.41 9.75C9.26 9.93 9.09 10.16 8.95 10.3C8.8 10.45 8.64 10.61 8.82 10.92C9 11.23 9.62 12.24 10.54 13.06C11.72 14.11 12.71 14.44 13.02 14.59C13.33 14.74 13.51 14.72 13.69 14.51C13.87 14.3 14.47 13.6 14.68 13.29C14.89 12.98 15.1 13.03 15.38 13.14C15.67 13.24 17.19 13.99 17.5 14.15C17.81 14.3 18.02 14.38 18.09 14.51C18.17 14.64 18.17 15.35 17.85 16.05Z"/></svg>
+            <span>Enviar para WhatsApp</span>
+          </button>
+        </form>
+
+        <!-- Localização -->
+        <div class="location-box reveal">
+          <div class="location-info">
+            <h3 class="location-title">Jardim Pestana Osasco</h3>
+            <p class="location-subtitle">Venha conhecer nosso espaço de perto</p>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/Pestana%2C%20Osasco/@-23.5388,-46.8014,17z?hl=pt-BR"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            <svg class="icon-inline" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 21C12 21 5 14.75 5 9.5C5 5.91015 8.13401 3 12 3C15.866 3 19 5.91015 19 9.5C19 14.75 12 21 12 21Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <circle cx="12" cy="9.5" r="2.5" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <span>Ver localização no mapa</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé Pequeno e Enxuto -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <p class="footer-brand">Hotelzinho Pet</p>
+        <p class="footer-detail">Jardim Pestana Osasco</p>
+        <p class="footer-detail">Segunda a sexta de 7 as 19h</p>
+        <p class="footer-detail">Sábado e domingo fechado</p>
+      </div>
+
+      <div class="footer-social">
+        <a
+          href="https://www.instagram.com/hotelzinho__pet?igsh=MXh1ZTB5MHlkcXUyMQ%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          aria-label="Instagram Hotelzinho Pet"
+        >
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+
+        <a
+          href="https://www.tiktok.com/@daiane.deltino?_r=1&_t=ZS-98TjTIRl2Ln"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          aria-label="TikTok Hotelzinho Pet"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16.6 5.82C15.92 5.04 15.54 4.04 15.54 3H12.45V15.4C12.43 16.71 11.36 17.77 10.05 17.77C8.72 17.77 7.65 16.69 7.65 15.37C7.65 13.79 9.17 12.61 10.74 13.09V9.93C7.29 9.47 4.55 12.16 4.55 15.37C4.55 18.7 7.31 21 10.05 21C13.08 21 15.54 18.54 15.54 15.5V9.01C16.79 9.91 18.33 10.44 19.99 10.44V7.35C19.99 7.35 18.11 7.44 16.6 5.82Z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+
+        <a
+          href="https://wa.me/5511913971117"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn social-btn-wa"
+          aria-label="WhatsApp Hotelzinho Pet"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.85 16.05C17.6 16.75 16.41 17.38 15.83 17.46C15.29 17.54 14.62 17.57 13.88 17.33C13.43 17.19 12.85 17 12.11 16.68C9 15.34 6.97 12.19 6.81 11.98C6.66 11.77 5.55 10.31 5.55 8.79C5.55 7.27 6.34 6.53 6.62 6.22C6.9 5.91 7.23 5.83 7.44 5.83C7.65 5.83 7.86 5.83 8.04 5.84C8.23 5.85 8.49 5.77 8.74 6.38C9 7 9.62 8.52 9.7 8.68C9.78 8.84 9.83 9.02 9.73 9.23C9.63 9.44 9.57 9.57 9.41 9.75C9.26 9.93 9.09 10.16 8.95 10.3C8.8 10.45 8.64 10.61 8.82 10.92C9 11.23 9.62 12.24 10.54 13.06C11.72 14.11 12.71 14.44 13.02 14.59C13.33 14.74 13.51 14.72 13.69 14.51C13.87 14.3 14.47 13.6 14.68 13.29C14.89 12.98 15.1 13.03 15.38 13.14C15.67 13.24 17.19 13.99 17.5 14.15C17.81 14.3 18.02 14.38 18.09 14.51C18.17 14.64 18.17 15.35 17.85 16.05Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Pop up de Regras do Hotel e Creche -->
+  <div class="modal-backdrop" id="rulesModal" role="dialog" aria-modal="true" aria-labelledby="rulesModalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 class="modal-title" id="rulesModalTitle">Regras do Hotel</h2>
+        <button type="button" class="modal-close" id="closeRulesBtn" aria-label="Fechar janela">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs" role="tablist" aria-label="Tipo de regras">
+        <button
+          type="button"
+          class="modal-tab is-active"
+          id="tabHotel"
+          role="tab"
+          aria-selected="true"
+          aria-controls="panelHotel"
+        >
+          Regras do Hotel Pet
+        </button>
+        <button
+          type="button"
+          class="modal-tab"
+          id="tabCreche"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panelCreche"
+        >
+          Regras da Creche Pet
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="rules-panel is-active" id="panelHotel" role="tabpanel" aria-labelledby="tabHotel">
+          <ul class="rules-list">
+            <li>Para garantir o bem estar e a segurança de todos os hóspedes siga nossas regras</li>
+            <li>O check in deve ser feito com antecedência para avaliação do pet e confirmação das vacinas</li>
+            <li>Apresentar carteira de vacinação atualizada V8 ou V10 Raiva Giárdia e Tosse dos Canis</li>
+            <li>O pet deve estar vermifugado e livre de pulgas e carrapatos</li>
+            <li>Não hospedamos pets no cio</li>
+            <li>Trazer algo especial seu ou do pet como coberta brinquedo caminha roupa ou item com seu cheirinho</li>
+            <li>Trazer a quantidade necessária de ração e petiscos para todo o período da estadia</li>
+            <li>Informar qualquer medicação ou necessidade especial do seu pet</li>
+            <li>Não nos responsabilizamos por objetos trazidos pelo tutor</li>
+            <li>Cancelamentos devem ser informados com no mínimo 48h de antecedência</li>
+            <li>Reservamo nos o direito de não aceitar ou interromper a hospedagem caso o pet apresente comportamento agressivo ou doenças contagiosas</li>
+            <li>Aqui seu pet é tratado com amor carinho e todo cuidado que merece</li>
+          </ul>
+        </div>
+
+        <div class="rules-panel" id="panelCreche" role="tabpanel" aria-labelledby="tabCreche" hidden>
+          <ul class="rules-list">
+            <li>Para um ambiente seguro divertido e harmonioso siga nossas regras</li>
+            <li>O pet deve passar por uma avaliação comportamental antes de iniciar</li>
+            <li>Apresentar carteira de vacinação atualizada V8 ou V10 Raiva Giárdia e Tosse dos Canis</li>
+            <li>O pet deve estar vermifugado e livre de pulgas e carrapatos</li>
+            <li>Não aceitamos pets no cio</li>
+            <li>Horário de funcionamento conforme agendamento</li>
+            <li>O responsável deve informar qualquer mudança de comportamento ou necessidade especial</li>
+            <li>Recomendamos alimentação leve antes da creche</li>
+            <li>Não nos responsabilizamos por objetos trazidos pelo tutor</li>
+            <li>Cancelamentos ou reagendamentos devem ser informados com no mínimo 24h de antecedência</li>
+            <li>Reservamo nos o direito de não aceitar o pet caso apresente comportamento agressivo ou doenças contagiosas</li>
+            <li>Diversão cuidado e segurança para o seu melhor amigo</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-block" id="modalDoneBtn">Entendi</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

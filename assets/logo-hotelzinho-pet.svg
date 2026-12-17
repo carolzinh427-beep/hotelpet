@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 52" fill="none" role="img" aria-label="Logo Hotelzinho Pet">
+  <g transform="translate(2, 4)">
+    <path d="M22 4L4 19H9V38C9 40.2091 10.7909 42 13 42H31C33.2091 42 35 40.2091 35 38V19H40L22 4Z" fill="#D97742"/>
+    <ellipse cx="22" cy="29.5" rx="6" ry="4.8" fill="#FFFFFF"/>
+    <circle cx="15.2" cy="23.2" r="2.3" fill="#FFFFFF"/>
+    <circle cx="19.5" cy="20.4" r="2.3" fill="#FFFFFF"/>
+    <circle cx="24.5" cy="20.4" r="2.3" fill="#FFFFFF"/>
+    <circle cx="28.8" cy="23.2" r="2.3" fill="#FFFFFF"/>
+  </g>
+  <text x="52" y="29" fill="#4A3525" font-family="'Fredoka', 'Nunito', sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">Hotelzinho Pet</text>
+  <g transform="translate(52, 34)" fill="#E2A829">
+    <path d="M5 0L6.3 3.2L9.8 3.5L7.1 5.8L7.9 9.2L5 7.4L2.1 9.2L2.9 5.8L0.2 3.5L3.7 3.2L5 0Z"/>
+    <path d="M17 0L18.3 3.2L21.8 3.5L19.1 5.8L19.9 9.2L17 7.4L14.1 9.2L14.9 5.8L12.2 3.5L15.7 3.2L17 0Z"/>
+    <path d="M29 0L30.3 3.2L33.8 3.5L31.1 5.8L31.9 9.2L29 7.4L26.1 9.2L26.9 5.8L24.2 3.5L27.7 3.2L29 0Z"/>
+    <path d="M41 0L42.3 3.2L45.8 3.5L43.1 5.8L43.9 9.2L41 7.4L38.1 9.2L38.9 5.8L36.2 3.5L39.7 3.2L41 0Z"/>
+    <path d="M53 0L54.3 3.2L57.8 3.5L55.1 5.8L55.9 9.2L53 7.4L50.1 9.2L50.9 5.8L48.2 3.5L51.7 3.2L53 0Z"/>
+  </g>
+</svg>
