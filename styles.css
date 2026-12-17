@@ -371,19 +371,6 @@ a {
   font-weight: 800;
   color: var(--ink-black);
   max-width: 460px;
-  margin-bottom: 16px;
-}
-
-.hero-callout {
-  display: inline-block;
-  background-color: var(--accent-sage-soft);
-  border: 1.5px solid var(--accent-sage);
-  color: var(--ink-black);
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.96rem;
-  padding: 7px 18px;
-  border-radius: var(--radius-pill);
   margin-bottom: 24px;
 }
 
